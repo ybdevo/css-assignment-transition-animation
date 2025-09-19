@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Case 5</title>
+    <style>
+      :root {
+        --container-width: 1500px;
+        --container-height: 750px;
+      }
+
+      body {
+        align-content: center;
+        height: 100vh;
+        width: 100vw;
+      }
+
+      section {
+        width: var(--container-width);
+        height: var(--container-height);
+        border: 5px solid black;
+        margin: auto;
+      }
+
+      section > img {
+        width: var(--container-width);
+        height: var(--container-height);
+        position: absolute;
+        object-fit: cover;
+
+        animation: slider 16s infinite;
+        animation-direction: normal;
+      }
+
+      section > img:nth-child(1) {
+        z-index: 4;
+        animation-delay: 0s;
+      }
+
+      section > img:nth-child(2) {
+        z-index: 3;
+        animation-delay: 4s;
+      }
+
+      section > img:nth-child(3) {
+        z-index: 2;
+        animation-delay: 8s;
+      }
+
+      section > img:nth-child(4) {
+        z-index: 1;
+        animation-delay: 12s;
+      }
+
+      @keyframes slider {
+        0% {
+          margin: 0;
+        }
+
+        25% {
+          opacity: 1;
+          margin-left: 100vw;
+        }
+
+        50% {
+          opacity: 0;
+          margin-left: 100vw;
+        }
+
+        75% {
+          opacity: 0;
+          margin-left: 100vw;
+        }
+
+        100% {
+          opacity: 0;
+          margin-left: 100vw;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <section>
+      <img src="/assets/images/aesthetic_deer.jpg" alt="aesthetic_deer" />
+      <img src="/assets/images/apex_octane.jpg" alt="apex_octane" />
+      <img
+        src="/assets/images/astronaut_jellyfish.jpg"
+        alt="astronaut_jellyfish"
+      />
+      <img src="/assets/images/car_on_mars.jpg" alt="car_on_mars" />
+    </section>
+  </body>
+</html>
