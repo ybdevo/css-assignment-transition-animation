@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/assets/lib/fontawesome/css/all.min.css">
+    <title>Task 1</title>
+</head>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+    }
+    div {
+        display: flex;
+        flex-direction: row;
+        position: relative;
+        height: 50px;
+        width: 200px;
+        margin-top: 30px;
+        border: 2px solid black;
+        border-radius: 0px 20px 20px 0;
+        align-items: center;
+        padding-left: 20px;
+        transition: 1000ms ease;
+        margin-left: -100px;
+        box-shadow: 5px 5px black;
+    }
+    div:hover {
+        margin-left: 0;
+        width: 200px;
+    }
+    .emoji {
+        position: absolute;
+        right: 30px;
+    }
+</style>
+<body>
+    <section>
+        <div>
+            <p>Home</p>
+            <i class="fa-solid fa-house emoji" style="color: #000000;"></i>
+        </div>
+        <div>
+            <p>About</p>
+            <i class="fa-solid fa-address-card emoji" style="color: #000000;"></i>
+        </div>
+        <div>
+            <p>Nothing</p>
+            <i class="fa-solid fa-wind emoji" style="color: #000000;"></i>
+        </div>
+        <div>
+            <p>Blah</p>
+            <i class="fa-solid fa-bell emoji" style="color: #000000;"></i>
+        </div>
+    </section>
+    <script src="/assets/lib/fontawesome/js/all.min.js"></script>
+</body>
+</html>
