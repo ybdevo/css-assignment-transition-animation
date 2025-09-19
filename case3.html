@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Case 3</title>
+    <style>
+      :root {
+        --section-width: 1000px;
+        --section-height: 700px;
+
+        --div-width: 200px;
+        --div-height: 100px;
+      }
+
+      body {
+        width: var(--section-width);
+        height: var(--section-height);
+        border: 3px solid black;
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        margin: auto;
+        overflow: hidden;
+      }
+
+      div {
+        background-color: blue;
+        width: var(--div-width);
+        height: var(--div-height);
+        border-radius: 30px;
+
+        animation: color-move 5s infinite;
+        animation-direction: alternate;
+      }
+
+      @keyframes color-move {
+        0% {
+          background-color: orange;
+          transform: rotate(0deg);
+          margin-top: 0;
+          margin-left: 0;
+        }
+
+        25% {
+          background-color: red;
+          margin-top: 0;
+          margin-left: calc(var(--section-width) - var(--div-width));
+          transform: rotate(180deg);
+        }
+
+        50% {
+          background-color: aqua;
+          margin-top: calc(var(--section-height) - var(--div-height));
+          margin-left: calc(var(--section-width) - var(--div-width));
+          transform: rotate(360deg);
+        }
+
+        75% {
+          background-color: green;
+          margin-top: calc(var(--section-height) - var(--div-height));
+          transform: rotate(540deg);
+        }
+
+        100% {
+          background-color: black;
+          margin-top: 0;
+          margin-left: 0;
+          transform: rotate(720deg);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div></div>
+  </body>
+</html>
